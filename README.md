@@ -19,7 +19,7 @@ Slack, Notes, the terminal.
 ## Install
 
 Download the latest build from the
-[Releases page](https://github.com/Punnawit9285/keyflip/releases) — for a Mac
+[Releases page](https://github.com/KAOPUNnawit/keyflip/releases) — for a Mac
 or a Windows PC. There is no iPhone or iPad version.
 
 ### macOS
@@ -28,7 +28,7 @@ or a Windows PC. There is no iPhone or iPad version.
 *Terminal*, Return), paste this and press Return:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Punnawit9285/keyflip/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/KAOPUNnawit/keyflip/main/install.sh | bash
 ```
 
 It downloads the latest build for your Mac — Apple silicon or Intel — checks
@@ -97,7 +97,7 @@ not code-signed: **More info → Run anyway**.
 ### From source
 
 ```sh
-git clone https://github.com/Punnawit9285/keyflip && cd keyflip
+git clone https://github.com/KAOPUNnawit/keyflip && cd keyflip
 python3 -m venv .venv && .venv/bin/python -m pip install -e .
 .venv/bin/keyflip
 ```

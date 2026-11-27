@@ -1,7 +1,7 @@
 #!/bin/bash
 # Install or update keyflip on a Mac, with no Gatekeeper dialog to get past.
 #
-#   curl -fsSL https://raw.githubusercontent.com/Punnawit9285/keyflip/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/KAOPUNnawit/keyflip/main/install.sh | bash
 #
 # A browser stamps everything it downloads with com.apple.quarantine, and that
 # stamp is the whole reason macOS refuses to open keyflip: the build is not
@@ -14,7 +14,7 @@
 # the latest release; CI uses it to try a build before releasing it.
 set -euo pipefail
 
-REPO="Punnawit9285/keyflip"
+REPO="KAOPUNnawit/keyflip"
 APP="/Applications/keyflip.app"
 
 say() { printf '%s\n' "$*"; }
